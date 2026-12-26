@@ -68,6 +68,7 @@ export default function BookingsPage() {
             const res = await fetch(`${API_BASE_URL}/users/barbers`);
             if (res.ok) {
                 const data = await res.json();
+            if (typeof data.whatsappUrl === 'string' && data.whatsappUrl.startsWith('https://api.whatsapp.com/send?')) window.open(data.whatsappUrl, '_blank', 'noopener,noreferrer');
                 setAvailableBarbers(data);
             }
         } catch (error) {

@@ -70,6 +70,7 @@ export function AppSidebar({ defaultCollapsed = true, className }: AppSidebarPro
         { name: 'Profit & Loss', href: '/dashboard/profit-loss', icon: LineChart },
         { name: 'Expenses', href: '/dashboard/expenses', icon: Wallet },
         { name: 'Payroll', href: '/dashboard/payroll', icon: DollarSign },
+        { name: 'WhatsApp', href: '/dashboard/whatsapp', icon: Calendar },
         { name: 'Bookings', href: '/dashboard/bookings', icon: Calendar },
         { name: 'Analytics', href: '/dashboard/analytics', icon: BarChart3 },
         ...(user?.role === 'owner' ? [

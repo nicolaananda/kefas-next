@@ -1,3 +1,4 @@
+import WhatsAppPage from './pages/dashboard/WhatsApp';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import LoginPage from './pages/Login';
@@ -91,6 +92,7 @@ export default function App() {
             }
           >
             <Route index element={<DashboardHome />} />
+            <Route path="whatsapp" element={<WhatsAppPage />} />
             <Route path="daily" element={<DailyPage />} />
             <Route path="services" element={<ServicesPage />} />
             <Route path="customers" element={<CustomersPage />} />
